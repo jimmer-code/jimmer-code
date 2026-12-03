@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <clipPath id="mcp-clip-light">
+      <rect width="640" height="360" rx="10" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#mcp-clip-light)">
+    <rect width="640" height="360" fill="#ffffff" />
+
+    <!-- Top bar -->
+    <rect x="0" y="0" width="640" height="34" fill="#f6f8fa" />
+    <line x1="0" y1="34" x2="640" y2="34" stroke="#d0d7de" stroke-width="1" />
+    <circle cx="18" cy="17" r="4.5" fill="#d0d7de" />
+    <circle cx="34" cy="17" r="4.5" fill="#d0d7de" />
+    <circle cx="50" cy="17" r="4.5" fill="#d0d7de" />
+    <text x="72" y="21" fill="#59636e" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="600">jq-docs-mcp · Grounded Quantitative API Server</text>
+
+    <!-- Title -->
+    <text x="34" y="74" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="700">JoinQuant Docs MCP Server</text>
+    <text x="34" y="98" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">Force coding agents to query exact API schemas instead of hallucinating signatures</text>
+
+    <!-- 3 KPI blocks -->
+    <rect x="34" y="120" width="180" height="72" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+    <text x="50" y="152" fill="#0969da" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="24" font-weight="700">221</text>
+    <text x="50" y="174" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">Indexed API Functions</text>
+
+    <rect x="230" y="120" width="180" height="72" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+    <text x="246" y="152" fill="#1a7f37" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="24" font-weight="700">2,479</text>
+    <text x="246" y="174" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">Structured Schema Fields</text>
+
+    <rect x="426" y="120" width="180" height="72" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+    <text x="442" y="152" fill="#8250df" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="24" font-weight="700">0 Guess</text>
+    <text x="442" y="174" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12">Deterministic Doc Lookup</text>
+
+    <!-- Protocol flow box -->
+    <rect x="34" y="210" width="572" height="84" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+    <text x="52" y="234" fill="#6e7781" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="600">AGENT TOOL CALL FLOW</text>
+
+    <rect x="52" y="246" width="142" height="32" rx="6" fill="#eff2f5" stroke="#d0d7de" />
+    <text x="123" y="266" text-anchor="middle" fill="#1f2328" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5">Coding Agent</text>
+
+    <line x1="194" y1="262" x2="232" y2="262" stroke="#0969da" stroke-width="1.8" />
+    <polygon points="232,258 240,262 232,266" fill="#0969da" />
+
+    <rect x="242" y="246" width="152" height="32" rx="6" fill="#ddf4ff" stroke="#0969da" />
+    <text x="318" y="266" text-anchor="middle" fill="#0969da" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600">jq-docs-mcp</text>
+
+    <line x1="394" y1="262" x2="432" y2="262" stroke="#1a7f37" stroke-width="1.8" />
+    <polygon points="432,258 440,262 432,266" fill="#1a7f37" />
+
+    <rect x="442" y="246" width="146" height="32" rx="6" fill="#dafbe1" stroke="#1a7f37" />
+    <text x="515" y="266" text-anchor="middle" fill="#1a7f37" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600">Verified Schema</text>
+
+    <!-- Footer -->
+    <text x="34" y="328" fill="#6e7781" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11">MCP Protocol · Quant Engineering · Claude Code / Codex / OpenCode</text>
+  </g>
+  <rect x="0.5" y="0.5" width="639" height="359" rx="10" stroke="#d0d7de" stroke-width="1" />
+</svg>
