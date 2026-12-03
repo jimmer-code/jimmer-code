@@ -1,8 +1,8 @@
-### Hi, I'm Jimmer 👋
+### Jimmer
 
-独立开发者。我和一群 AI Agent 一起工作：我负责想清楚要什么、定规则、把关质量，Agent 负责大部分代码。这样一个人也能把想法做成每天有人在用的线上产品，从数据管线、网页、安卓 App 到 MCP 工具都有。
+平时写点自己想用的东西：每天看的新闻、练牌的工具、地铁站名打字游戏、看球的页面。下面这些都在线上，代码大部分是 AI 写的，我负责想做什么、哪里不对。
 
-<sub>Indie developer working with a team of AI agents: I decide what to build, set the rules and own the quality bar; the agents write most of the code. That is how one person ships real products people use every day — data pipelines, web apps, Android apps and MCP tools.</sub>
+<sub>I build things I want to use myself — the news I read every morning, a poker trainer, a typing game, a sports board. Everything below is live. AI writes most of the code; I decide what to build and what isn't good enough yet.</sub>
 
 [𝕏 @JimmerAI](https://x.com/JimmerAI) · [world.acity.me](https://world.acity.me) · [lemonation.cloud](https://skill.lemonation.cloud)
 
@@ -72,13 +72,3 @@
 
 - **[nba2k](https://github.com/jimmer-code/nba2k)**：可以玩的 NBA 总经理模拟器。<sub>A playable NBA GM simulator.</sub>
 - **[spotify-sync-qqmusic](https://github.com/jimmer-code/spotify-sync-qqmusic)**：Spotify 歌单每天自动同步到 QQ 音乐。<sub>Daily Spotify → QQ Music playlist sync.</sub>
-
----
-
-#### 我怎么做东西 · How I build
-
-- **Agent 写代码，我定规则。** 每个项目有一份 `AGENTS.md` 讲清边界和约束，几个 Agent 并行开发、交叉审查。<sub>Agents write the code; I write the rules. Every repo has an `AGENTS.md`, agents work in parallel and review each other.</sub>
-- **事实交给代码，不交给模型。** 涨跌、时间、数字这类事实都由确定性代码计算，LLM 只负责写作，输出再过一道校验闸门。<sub>Facts come from deterministic code, never from the model; LLM output is validated before it ships.</sub>
-- **做完就上线。** 小服务器加静态发布，用 cron 和 launchd 调度，统一监控，成本很低。<sub>Ship it: small servers, static publishing, cron/launchd and one ops hub.</sub>
-
-<sub>TypeScript · Python · Kotlin · Swift · React · Next.js · Jetpack Compose · MCP · Claude / GPT / DeepSeek</sub>
