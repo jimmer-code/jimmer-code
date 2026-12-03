@@ -1,8 +1,21 @@
 ### Jimmer
 
-平时写点自己想用的东西：每天看的新闻、练牌的工具、地铁站名打字游戏、看球的页面。下面这些都在线上，代码大部分是 AI 写的，我负责想做什么、哪里不对。
+```console
+$ whoami
+jimmer  # 写代码的，写完就上线
 
-<sub>I build things I want to use myself — the news I read every morning, a poker trainer, a typing game, a sports board. Everything below is live. AI writes most of the code; I decide what to build and what isn't good enough yet.</sub>
+$ ls ~/live
+world.acity.me   hotel.acity.me   poker.acity.me   news.acity.me
+typing.lemonation.cloud   sport.lemonation.cloud
+
+$ cat ~/.stack
+TypeScript  Python  Kotlin  Rust  Swift
+React  Next.js  Jetpack Compose  WASM  MCP
+```
+
+从数据管线写到安卓 NDK，从浏览器里跑的 WASM 扑克求解器，写到用 Z3 证明不变量的新闻流水线。
+
+<sub>Data pipelines to the Android NDK. An in-browser WASM poker solver, a news pipeline with Z3-proved invariants. If I build it, it ships.</sub>
 
 [𝕏 @JimmerAI](https://x.com/JimmerAI) · [world.acity.me](https://world.acity.me) · [lemonation.cloud](https://skill.lemonation.cloud)
 
