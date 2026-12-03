@@ -2,7 +2,7 @@
 
 ```console
 $ whoami
-jimmer  # 写代码的，写完就上线
+jimmer  # 写代码的
 
 $ ls ~/live
 world.acity.me   hotel.acity.me   poker.acity.me   news.acity.me
