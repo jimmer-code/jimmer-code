@@ -41,16 +41,16 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://sport.lemonation.cloud"><img src="assets/sport.jpg" alt="看球啦 SportsBoard"></a>
+      <br><b><a href="https://github.com/jimmer-code/sports-board">看球啦 · SportsBoard</a></b>
+      <br>像素风体育看板：NBA、网球、F1 的赛程和直播比分，附东西部排名、F1 赛季档案和基于 OpenF1 的实时 Pit Wall。
+      <br><sub>Pixel-art live sports dashboard for NBA, tennis and F1, with standings, a season archive and an OpenF1 Pit Wall.</sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://news.acity.me"><img src="assets/news.jpg" alt="柠檬新闻 Lemonation News"></a>
       <br><b><a href="https://news.acity.me">柠檬新闻 · Lemonation News</a></b>
       <br>Bloomberg、卫报、The Verge、半岛电视台的中文镜像，自动抓取、翻译、发布。
       <br><sub>Chinese mirror of major English-language outlets, scraped, translated and published automatically.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://skill.lemonation.cloud"><img src="assets/skill.jpg" alt="技能书架 Skill Library"></a>
-      <br><b><a href="https://skill.lemonation.cloud">技能书架 · Skill Library</a></b>
-      <br>给 AI 编程助手装技能的书架：复制一句指令，交给 Claude Code、Codex 或 OpenCode 自动安装。
-      <br><sub>A shelf of installable skills for coding agents — copy one instruction, let your agent install it.</sub>
     </td>
   </tr>
 </table>
@@ -59,6 +59,7 @@
 
 - **[jq-docs-mcp](https://github.com/jimmer-code/jq-docs-mcp)**：聚宽量化 API 文档 MCP 服务器，内置 221 个函数和 2,479 个字段，让模型查真文档而不是靠记忆。<sub>JoinQuant API docs as an MCP server.</sub>
 - **[dsh-next-message](https://github.com/jimmer-code/dsh-next-message)**：预测你的下一条消息，输入框显示灰字，按 Tab 填入。<sub>Next-message prediction plugin for an agent chat UI.</sub>
+- **[技能书架](https://skill.lemonation.cloud)**：给 AI 编程助手装技能的书架，复制一句指令，交给 Claude Code、Codex 或 OpenCode 自动安装。<sub>Installable skills for coding agents.</sub>
 - **[codex-retry](https://github.com/jimmer-code/codex-retry)**：Codex / ChatGPT 桌面端提示模型满载时自动点「重试」，后台运行，不用 OCR。<sub>Auto-retry for the Codex macOS app when the model is at capacity.</sub>
 
 #### 安卓 · Android
@@ -69,7 +70,6 @@
 
 #### 其他 · More
 
-- **[看球啦 SportsBoard](https://sport.lemonation.cloud)**：NBA、网球、F1 赛程与比分看板，像素风，带 F1 实时 Pit Wall 和赛季档案。<sub>Pixel-art sports dashboard for NBA, tennis and F1.</sub>
 - **[nba2k](https://github.com/jimmer-code/nba2k)**：可以玩的 NBA 总经理模拟器。<sub>A playable NBA GM simulator.</sub>
 - **[spotify-sync-qqmusic](https://github.com/jimmer-code/spotify-sync-qqmusic)**：Spotify 歌单每天自动同步到 QQ 音乐。<sub>Daily Spotify → QQ Music playlist sync.</sub>
 
